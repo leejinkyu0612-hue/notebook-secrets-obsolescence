@@ -1,0 +1,282 @@
+{
+ "fetch_fail": 0,
+ "parse_fail": 26,
+ "repos_by_quarter": {
+  "2023Q1": 65,
+  "2023Q2": 80,
+  "2023Q3": 80,
+  "2023Q4": 80,
+  "2024Q1": 80,
+  "2024Q2": 80,
+  "2024Q3": 80,
+  "2024Q4": 80,
+  "2025Q1": 80,
+  "2025Q2": 80,
+  "2025Q3": 80,
+  "2025Q4": 80,
+  "2026Q1": 80,
+  "2026Q2": 80,
+  "2026Q3": 80
+ },
+ "llm_repos": 783,
+ "nb_per_repo_median": 3.0,
+ "last_commit_year_llm": {
+  "2023": 777,
+  "2024": 745,
+  "2025": 956,
+  "2026": 737
+ },
+ "secret_matches_by_location": {
+  "source_code": 170,
+  "output": 48,
+  "source_markdown": 12,
+  "metadata": 1
+ },
+ "secret_matches_by_rule": {
+  "openai_generic": 21,
+  "openai_legacy": 90,
+  "aws_akid": 21,
+  "google_api": 15,
+  "huggingface": 37,
+  "openai_proj": 18,
+  "langsmith": 10,
+  "tavily": 6,
+  "groq": 9,
+  "pinecone": 1,
+  "openrouter": 3
+ },
+ "distinct_secret_strings": 130,
+ "secret_notebooks_by_location": {
+  "source_code": 114,
+  "output": 32,
+  "source_markdown": 8,
+  "metadata": 1
+ },
+ "placeholder_only_notebooks": 10,
+ "secret_by_year_llm": {
+  "2023": [
+   0.0695,
+   0.0537,
+   0.0896,
+   54,
+   777
+  ],
+  "2024": [
+   0.0523,
+   0.0385,
+   0.0708,
+   39,
+   745
+  ],
+  "2025": [
+   0.023,
+   0.0152,
+   0.0346,
+   22,
+   956
+  ],
+  "2026": [
+   0.0163,
+   0.0093,
+   0.0282,
+   12,
+   737
+  ]
+ },
+ "safe_by_year_llm": {
+  "2023": 0.7825,
+  "2024": 0.6658,
+  "2025": 0.7563,
+  "2026": 0.8033
+ },
+ "secret_given_safe": {
+  "0": [
+   36,
+   796
+  ],
+  "1": [
+   91,
+   2419
+  ]
+ },
+ "llm_uses": {
+  "openai": 1985,
+  "langchain": 1449,
+  "anthropic": 97,
+  "google": 230
+ },
+ "retired_model_ids_top15": [
+  [
+   "gpt-3.5-turbo",
+   603
+  ],
+  [
+   "text-davinci-003",
+   155
+  ],
+  [
+   "gpt-4",
+   95
+  ],
+  [
+   "gpt-3.5-turbo-0301",
+   55
+  ],
+  [
+   "gpt-3.5-turbo-0125",
+   42
+  ],
+  [
+   "gpt-3.5-turbo-instruct",
+   36
+  ],
+  [
+   "gemini-1.5-flash",
+   34
+  ],
+  [
+   "gemini-2.0-flash",
+   27
+  ],
+  [
+   "gemini-1.5-pro",
+   25
+  ],
+  [
+   "gpt-3.5-turbo-0613",
+   20
+  ],
+  [
+   "gpt-3.5-turbo-1106",
+   18
+  ],
+  [
+   "claude-3-haiku-20240307",
+   18
+  ],
+  [
+   "claude-3-5-sonnet-20240620",
+   17
+  ],
+  [
+   "code-davinci-002",
+   13
+  ],
+  [
+   "text-ada-001",
+   12
+  ]
+ ],
+ "retired_model_notebooks_by_provider": {
+  "OpenAI": 1137,
+  "Google": 122,
+  "Anthropic": 54
+ },
+ "lc_statements_distinct": 686,
+ "lc_statements_resolve": 63,
+ "lc_failing_modules_top10": [
+  [
+   "langchain.agents",
+   54
+  ],
+  [
+   "langchain.document_loaders",
+   49
+  ],
+  [
+   "langchain.chains",
+   43
+  ],
+  [
+   "langchain",
+   37
+  ],
+  [
+   "langchain.prompts",
+   28
+  ],
+  [
+   "langchain.memory",
+   25
+  ],
+  [
+   "langchain.schema",
+   24
+  ],
+  [
+   "langchain.output_parsers",
+   21
+  ],
+  [
+   "langchain.embeddings",
+   19
+  ],
+  [
+   "langchain.llms",
+   18
+  ]
+ ],
+ "pins_distinct": 38,
+ "pins_installable": 18,
+ "pins_langchain": {
+  "langchain==0.0.141": false,
+  "langchain==0.0.148": false,
+  "langchain==0.0.162": false,
+  "langchain==0.0.173": false,
+  "langchain==0.0.208": false,
+  "langchain==0.0.219": false,
+  "langchain==0.0.222": false,
+  "langchain==0.0.233": false,
+  "langchain==0.0.299": false,
+  "langchain==0.0.304": false,
+  "langchain==0.0.316": false,
+  "langchain==0.0.335": false,
+  "langchain==0.0.340": false,
+  "langchain==0.0.346": false,
+  "langchain==0.1.13": false,
+  "langchain==0.1.20": false,
+  "langchain==0.1.6": false,
+  "langchain==0.2.11": false,
+  "langchain==0.2.5": false,
+  "langchain==0.3.23": true,
+  "langchain==0.3.27": true,
+  "langchain==0.3.7": false,
+  "langchain>=0.1.11": true
+ },
+ "lc_pinned_legacy_notebooks": 47,
+ "n_event_types_per_broken": {
+  "2": 682,
+  "1": 1113,
+  "3": 31
+ },
+ "broken_by_year_type": {
+  "2023": {
+   "model": 503,
+   "openai_v0": 344,
+   "langchain_v1_import": 368,
+   "langchain_pin_uninstallable": 21,
+   "assistants_api": 1
+  },
+  "2024": {
+   "langchain_v1_import": 362,
+   "model": 303,
+   "langchain_pin_uninstallable": 20,
+   "assistants_api": 4,
+   "openai_v0": 27
+  },
+  "2025": {
+   "langchain_v1_import": 300,
+   "model": 195,
+   "langchain_pin_uninstallable": 2,
+   "assistants_api": 1,
+   "openai_v0": 5
+  },
+  "2026": {
+   "langchain_v1_import": 61,
+   "model": 48,
+   "openai_v0": 1,
+   "langchain_pin_uninstallable": 4
+  }
+ },
+ "both_secret_and_broken": 103
+}

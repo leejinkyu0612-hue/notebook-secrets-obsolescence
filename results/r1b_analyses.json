@@ -1,0 +1,149 @@
+{
+ "loc_llm127": {
+  "source_code": 102,
+  "output": 29,
+  "outside_only": 25,
+  "source_markdown": 6,
+  "metadata": 1
+ },
+ "hosted_split": {
+  "0": {
+   "n": 1028,
+   "sec": [
+    0.0233,
+    0.0157,
+    0.0345
+   ],
+   "incompat": [
+    0.5097,
+    0.4792,
+    0.5402
+   ]
+  },
+  "1": {
+   "n": 2187,
+   "sec": [
+    0.0471,
+    0.039,
+    0.0568
+   ],
+   "incompat": [
+    0.5953,
+    0.5746,
+    0.6157
+   ]
+  }
+ },
+ "incompat_py311_pins": [
+  0.5602,
+  0.543,
+  0.5773,
+  1801,
+  3215
+ ],
+ "H3_wo_lc": {
+  "events": 1079,
+  "n": 3215,
+  "terms": {
+   "year_c": [
+    0.199,
+    0.161,
+    0.246
+   ],
+   "openai": [
+    52.069,
+    28.007,
+    96.803
+   ],
+   "langchain": [
+    0.857,
+    0.599,
+    1.227
+   ],
+   "anthropic": [
+    19.009,
+    4.701,
+    76.862
+   ],
+   "google": [
+    115.615,
+    39.531,
+    338.137
+   ],
+   "log_code": [
+    1.281,
+    0.992,
+    1.652
+   ],
+   "log_stars": [
+    0.894,
+    0.797,
+    1.004
+   ]
+  }
+ },
+ "S1_repeated_200": {
+  "sec_mean": 0.0632,
+  "sec_range": [
+   0.0536,
+   0.0715
+  ],
+  "incompat_mean": 0.6005,
+  "incompat_range": [
+   0.5824,
+   0.6232
+  ]
+ },
+ "near_dup_codehash": {
+  "n": 3008,
+  "removed": 207,
+  "sec": [
+   0.0409,
+   0.0344,
+   0.0486
+  ],
+  "incompat": [
+   0.5588,
+   0.541,
+   0.5765
+  ]
+ },
+ "model_events_comment_only": {
+  "notebooks_with_model_event": 1049,
+  "only_in_comments": 29
+ },
+ "ipw_ci": {
+  "sec": [
+   0.0127,
+   0.007,
+   0.021
+  ],
+  "incompat": [
+   0.4549,
+   0.4124,
+   0.4986
+  ]
+ },
+ "ipw_by_year": {
+  "2023": {
+   "sec": 0.0935,
+   "incompat": 0.9482
+  },
+  "2024": {
+   "sec": 0.024,
+   "incompat": 0.7211
+  },
+  "2025": {
+   "sec": 0.0048,
+   "incompat": 0.4539
+  },
+  "2026": {
+   "sec": 0.0079,
+   "incompat": 0.2242
+  }
+ },
+ "pins_breakdown": {
+  "langchain": 23,
+  "openai": 15
+ }
+}

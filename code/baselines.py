@@ -19,7 +19,7 @@ json.dump(gl_rows, open(os.path.join(out, "gitleaks_findings.json"), "w", encodi
 vend = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "vendor")
 code = ("import sys,json;sys.path.append(r'%s');from detect_secrets import SecretsCollection;from detect_secrets.settings import default_settings;"
         "files=sys.argv[1:];sc=SecretsCollection()\nwith default_settings():\n  [sc.scan_file(f) for f in files]\nprint(json.dumps(sc.json()))") % vend
-files = sorted(glob.glob(os.path.join(nbdir, "*.ipynb")))
+files = sorted(glob.glob(os.path.join(nbdir, "*.ipynb")) + glob.glob(os.path.join(nbdir, "*.txt")))
 ds_rows = []
 from concurrent.futures import ThreadPoolExecutor
 
@@ -39,4 +39,5 @@ for res in results:
             ds_rows.append({"nbfile": os.path.basename(fpath), "type": x.get("type"), "line": x.get("line_number")})
 json.dump(ds_rows, open(os.path.join(out, "detectsecrets_findings.json"), "w", encoding="utf-8"), indent=1)
 print("gitleaks", len(gl_rows), "detect-secrets", len(ds_rows), "files", len(files))
+
 

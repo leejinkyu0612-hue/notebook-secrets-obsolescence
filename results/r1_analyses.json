@@ -1,0 +1,133 @@
+{
+ "A1_boot_sec_llm": {
+  "p": 0.0395,
+  "ci": [
+   0.0287,
+   0.0525
+  ]
+ },
+ "A1_boot_broken_llm": {
+  "p": 0.568,
+  "ci": [
+   0.5373,
+   0.5987
+  ]
+ },
+ "A1_boot_outside_only": {
+  "p": 0.2083,
+  "ci": [
+   0.1343,
+   0.2984
+  ]
+ },
+ "A7_ipw": {
+  "sec_provider": 0.0127,
+  "broken": 0.4549,
+  "frame_sizes": {
+   "2023Q1": 65,
+   "2023Q2": 223,
+   "2023Q3": 274,
+   "2023Q4": 327,
+   "2024Q1": 332,
+   "2024Q2": 413,
+   "2024Q3": 377,
+   "2024Q4": 347,
+   "2025Q1": 357,
+   "2025Q2": 431,
+   "2025Q3": 493,
+   "2025Q4": 420,
+   "2026Q1": 468,
+   "2026Q2": 493,
+   "2026Q3": 527
+  }
+ },
+ "A5_dedup": {
+  "n": 3105,
+  "removed": 110,
+  "sec": [
+   0.0399,
+   0.0336,
+   0.0474
+  ],
+  "broken": [
+   0.5636,
+   0.5461,
+   0.581
+  ]
+ },
+ "A8_modified_after_ref": {
+  "n": 0,
+  "excluded_broken": [
+   0.568,
+   0.5508,
+   0.585
+  ]
+ },
+ "A9_by_elapsed_months": {
+  "0-6": [
+   0.1403,
+   0.1091,
+   0.1785,
+   54,
+   385
+  ],
+  "6-12": [
+   0.147,
+   0.1162,
+   0.1843,
+   61,
+   415
+  ],
+  "12-24": [
+   0.4819,
+   0.451,
+   0.513,
+   479,
+   994
+  ],
+  "24-36": [
+   0.7883,
+   0.7572,
+   0.8163,
+   577,
+   732
+  ],
+  ">36": [
+   0.9507,
+   0.9318,
+   0.9645,
+   655,
+   689
+  ]
+ },
+ "A2_oracle": {
+  "E1_py313_langchain_openai": {
+   "statements": 686,
+   "resolve": 63
+  },
+  "E3_py313_plus_classic_community_openai": {
+   "statements": 686,
+   "resolve": 63
+  },
+  "E2_py311_langchain_openai": {
+   "statements": 686,
+   "resolve": 63
+  }
+ },
+ "A2_pins": {
+  "py313_installable": 18,
+  "py311_installable": 38,
+  "distinct": 38
+ },
+ "A4_parsed_vs_raw": {
+  "gitleaks_raw": 105,
+  "gitleaks_parsed": 210,
+  "ds_raw": 656,
+  "ds_parsed": 219,
+  "nbscan": 144,
+  "nbscan_and_gitleaks_raw": 61,
+  "nbscan_and_gitleaks_parsed": 114,
+  "jaccard_nb_gl_parsed": 0.475,
+  "jaccard_nb_ds_parsed": 0.1204
+ }
+}

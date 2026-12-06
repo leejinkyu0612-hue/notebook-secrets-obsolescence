@@ -1,0 +1,192 @@
+{
+ "langchain==0.0.141": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.0.148": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.0.162": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.0.173": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.0.208": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.0.219": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.0.222": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.0.233": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.0.299": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.0.304": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.0.316": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.0.335": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.0.340": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.0.346": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.1.13": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.1.20": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.1.6": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.2.11": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.2.5": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.3.23": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.3.27": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.3.7": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain>=0.1.11": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai<3": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==0.27.4": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==0.27.7": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==0.27.8": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==0.28": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==0.28.0": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==0.28.1": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==1.107.0": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==1.3.7": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==1.3.8": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==1.58.1": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==1.6.1": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==1.64.0": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==1.72.0": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==2.8.1": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ }
+}

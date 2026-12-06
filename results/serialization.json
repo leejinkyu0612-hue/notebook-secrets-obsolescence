@@ -1,0 +1,1982 @@
+{
+ "summary": {
+  "gitleaks_ipynb_double": "10/120",
+  "gitleaks_ipynb_single": "120/120",
+  "gitleaks_py_double": "119/120",
+  "gitleaks_py_single": "120/120",
+  "nbscan_ipynb_double": "120/120",
+  "nbscan_ipynb_single": "120/120"
+ },
+ "by_format": {
+  "openai_proj": {
+   "gitleaks_ipynb": "0/10 dq, 10/10 sq",
+   "gitleaks_py": "10/10 dq, 10/10 sq"
+  },
+  "openai_legacy": {
+   "gitleaks_ipynb": "0/10 dq, 10/10 sq",
+   "gitleaks_py": "10/10 dq, 10/10 sq"
+  },
+  "anthropic": {
+   "gitleaks_ipynb": "0/10 dq, 10/10 sq",
+   "gitleaks_py": "10/10 dq, 10/10 sq"
+  },
+  "google_api": {
+   "gitleaks_ipynb": "0/10 dq, 10/10 sq",
+   "gitleaks_py": "10/10 dq, 10/10 sq"
+  },
+  "huggingface": {
+   "gitleaks_ipynb": "0/10 dq, 10/10 sq",
+   "gitleaks_py": "10/10 dq, 10/10 sq"
+  },
+  "langsmith": {
+   "gitleaks_ipynb": "0/10 dq, 10/10 sq",
+   "gitleaks_py": "10/10 dq, 10/10 sq"
+  },
+  "tavily": {
+   "gitleaks_ipynb": "0/10 dq, 10/10 sq",
+   "gitleaks_py": "10/10 dq, 10/10 sq"
+  },
+  "groq": {
+   "gitleaks_ipynb": "0/10 dq, 10/10 sq",
+   "gitleaks_py": "10/10 dq, 10/10 sq"
+  },
+  "replicate": {
+   "gitleaks_ipynb": "0/10 dq, 10/10 sq",
+   "gitleaks_py": "10/10 dq, 10/10 sq"
+  },
+  "openrouter": {
+   "gitleaks_ipynb": "0/10 dq, 10/10 sq",
+   "gitleaks_py": "10/10 dq, 10/10 sq"
+  },
+  "github_pat": {
+   "gitleaks_ipynb": "10/10 dq, 10/10 sq",
+   "gitleaks_py": "10/10 dq, 10/10 sq"
+  },
+  "aws_akid": {
+   "gitleaks_ipynb": "0/10 dq, 10/10 sq",
+   "gitleaks_py": "9/10 dq, 10/10 sq"
+  }
+ },
+ "truth": [
+  {
+   "base": "s0000",
+   "format": "openai_proj",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0001",
+   "format": "openai_proj",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0002",
+   "format": "openai_proj",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0003",
+   "format": "openai_proj",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0004",
+   "format": "openai_proj",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0005",
+   "format": "openai_proj",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0006",
+   "format": "openai_proj",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0007",
+   "format": "openai_proj",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0008",
+   "format": "openai_proj",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0009",
+   "format": "openai_proj",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0010",
+   "format": "openai_proj",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0011",
+   "format": "openai_proj",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0012",
+   "format": "openai_proj",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0013",
+   "format": "openai_proj",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0014",
+   "format": "openai_proj",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0015",
+   "format": "openai_proj",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0016",
+   "format": "openai_proj",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0017",
+   "format": "openai_proj",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0018",
+   "format": "openai_proj",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0019",
+   "format": "openai_proj",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0020",
+   "format": "openai_legacy",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0021",
+   "format": "openai_legacy",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0022",
+   "format": "openai_legacy",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0023",
+   "format": "openai_legacy",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0024",
+   "format": "openai_legacy",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0025",
+   "format": "openai_legacy",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0026",
+   "format": "openai_legacy",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0027",
+   "format": "openai_legacy",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0028",
+   "format": "openai_legacy",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0029",
+   "format": "openai_legacy",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0030",
+   "format": "openai_legacy",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0031",
+   "format": "openai_legacy",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0032",
+   "format": "openai_legacy",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0033",
+   "format": "openai_legacy",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0034",
+   "format": "openai_legacy",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0035",
+   "format": "openai_legacy",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0036",
+   "format": "openai_legacy",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0037",
+   "format": "openai_legacy",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0038",
+   "format": "openai_legacy",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0039",
+   "format": "openai_legacy",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0040",
+   "format": "anthropic",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0041",
+   "format": "anthropic",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0042",
+   "format": "anthropic",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0043",
+   "format": "anthropic",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0044",
+   "format": "anthropic",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0045",
+   "format": "anthropic",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0046",
+   "format": "anthropic",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0047",
+   "format": "anthropic",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0048",
+   "format": "anthropic",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0049",
+   "format": "anthropic",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0050",
+   "format": "anthropic",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0051",
+   "format": "anthropic",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0052",
+   "format": "anthropic",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0053",
+   "format": "anthropic",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0054",
+   "format": "anthropic",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0055",
+   "format": "anthropic",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0056",
+   "format": "anthropic",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0057",
+   "format": "anthropic",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0058",
+   "format": "anthropic",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0059",
+   "format": "anthropic",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0060",
+   "format": "google_api",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0061",
+   "format": "google_api",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0062",
+   "format": "google_api",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0063",
+   "format": "google_api",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0064",
+   "format": "google_api",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0065",
+   "format": "google_api",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0066",
+   "format": "google_api",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0067",
+   "format": "google_api",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0068",
+   "format": "google_api",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0069",
+   "format": "google_api",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0070",
+   "format": "google_api",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0071",
+   "format": "google_api",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0072",
+   "format": "google_api",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0073",
+   "format": "google_api",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0074",
+   "format": "google_api",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0075",
+   "format": "google_api",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0076",
+   "format": "google_api",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0077",
+   "format": "google_api",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0078",
+   "format": "google_api",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0079",
+   "format": "google_api",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0080",
+   "format": "huggingface",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0081",
+   "format": "huggingface",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0082",
+   "format": "huggingface",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0083",
+   "format": "huggingface",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0084",
+   "format": "huggingface",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0085",
+   "format": "huggingface",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0086",
+   "format": "huggingface",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0087",
+   "format": "huggingface",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0088",
+   "format": "huggingface",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0089",
+   "format": "huggingface",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0090",
+   "format": "huggingface",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0091",
+   "format": "huggingface",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0092",
+   "format": "huggingface",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0093",
+   "format": "huggingface",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0094",
+   "format": "huggingface",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0095",
+   "format": "huggingface",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0096",
+   "format": "huggingface",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0097",
+   "format": "huggingface",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0098",
+   "format": "huggingface",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0099",
+   "format": "huggingface",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0100",
+   "format": "langsmith",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0101",
+   "format": "langsmith",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0102",
+   "format": "langsmith",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0103",
+   "format": "langsmith",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0104",
+   "format": "langsmith",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0105",
+   "format": "langsmith",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0106",
+   "format": "langsmith",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0107",
+   "format": "langsmith",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0108",
+   "format": "langsmith",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0109",
+   "format": "langsmith",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0110",
+   "format": "langsmith",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0111",
+   "format": "langsmith",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0112",
+   "format": "langsmith",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0113",
+   "format": "langsmith",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0114",
+   "format": "langsmith",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0115",
+   "format": "langsmith",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0116",
+   "format": "langsmith",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0117",
+   "format": "langsmith",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0118",
+   "format": "langsmith",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0119",
+   "format": "langsmith",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0120",
+   "format": "tavily",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0121",
+   "format": "tavily",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0122",
+   "format": "tavily",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0123",
+   "format": "tavily",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0124",
+   "format": "tavily",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0125",
+   "format": "tavily",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0126",
+   "format": "tavily",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0127",
+   "format": "tavily",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0128",
+   "format": "tavily",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0129",
+   "format": "tavily",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0130",
+   "format": "tavily",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0131",
+   "format": "tavily",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0132",
+   "format": "tavily",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0133",
+   "format": "tavily",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0134",
+   "format": "tavily",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0135",
+   "format": "tavily",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0136",
+   "format": "tavily",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0137",
+   "format": "tavily",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0138",
+   "format": "tavily",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0139",
+   "format": "tavily",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0140",
+   "format": "groq",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0141",
+   "format": "groq",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0142",
+   "format": "groq",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0143",
+   "format": "groq",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0144",
+   "format": "groq",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0145",
+   "format": "groq",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0146",
+   "format": "groq",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0147",
+   "format": "groq",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0148",
+   "format": "groq",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0149",
+   "format": "groq",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0150",
+   "format": "groq",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0151",
+   "format": "groq",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0152",
+   "format": "groq",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0153",
+   "format": "groq",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0154",
+   "format": "groq",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0155",
+   "format": "groq",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0156",
+   "format": "groq",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0157",
+   "format": "groq",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0158",
+   "format": "groq",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0159",
+   "format": "groq",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0160",
+   "format": "replicate",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0161",
+   "format": "replicate",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0162",
+   "format": "replicate",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0163",
+   "format": "replicate",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0164",
+   "format": "replicate",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0165",
+   "format": "replicate",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0166",
+   "format": "replicate",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0167",
+   "format": "replicate",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0168",
+   "format": "replicate",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0169",
+   "format": "replicate",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0170",
+   "format": "replicate",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0171",
+   "format": "replicate",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0172",
+   "format": "replicate",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0173",
+   "format": "replicate",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0174",
+   "format": "replicate",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0175",
+   "format": "replicate",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0176",
+   "format": "replicate",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0177",
+   "format": "replicate",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0178",
+   "format": "replicate",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0179",
+   "format": "replicate",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0180",
+   "format": "openrouter",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0181",
+   "format": "openrouter",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0182",
+   "format": "openrouter",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0183",
+   "format": "openrouter",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0184",
+   "format": "openrouter",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0185",
+   "format": "openrouter",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0186",
+   "format": "openrouter",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0187",
+   "format": "openrouter",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0188",
+   "format": "openrouter",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0189",
+   "format": "openrouter",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0190",
+   "format": "openrouter",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0191",
+   "format": "openrouter",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0192",
+   "format": "openrouter",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0193",
+   "format": "openrouter",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0194",
+   "format": "openrouter",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0195",
+   "format": "openrouter",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0196",
+   "format": "openrouter",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0197",
+   "format": "openrouter",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0198",
+   "format": "openrouter",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0199",
+   "format": "openrouter",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0200",
+   "format": "github_pat",
+   "quote": "double",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0201",
+   "format": "github_pat",
+   "quote": "double",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0202",
+   "format": "github_pat",
+   "quote": "double",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0203",
+   "format": "github_pat",
+   "quote": "double",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0204",
+   "format": "github_pat",
+   "quote": "double",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0205",
+   "format": "github_pat",
+   "quote": "double",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0206",
+   "format": "github_pat",
+   "quote": "double",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0207",
+   "format": "github_pat",
+   "quote": "double",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0208",
+   "format": "github_pat",
+   "quote": "double",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0209",
+   "format": "github_pat",
+   "quote": "double",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0210",
+   "format": "github_pat",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0211",
+   "format": "github_pat",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0212",
+   "format": "github_pat",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0213",
+   "format": "github_pat",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0214",
+   "format": "github_pat",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0215",
+   "format": "github_pat",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0216",
+   "format": "github_pat",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0217",
+   "format": "github_pat",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0218",
+   "format": "github_pat",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0219",
+   "format": "github_pat",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0220",
+   "format": "aws_akid",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0221",
+   "format": "aws_akid",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0222",
+   "format": "aws_akid",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": false,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0223",
+   "format": "aws_akid",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0224",
+   "format": "aws_akid",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0225",
+   "format": "aws_akid",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0226",
+   "format": "aws_akid",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0227",
+   "format": "aws_akid",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0228",
+   "format": "aws_akid",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0229",
+   "format": "aws_akid",
+   "quote": "double",
+   "gitleaks_ipynb": false,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0230",
+   "format": "aws_akid",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0231",
+   "format": "aws_akid",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0232",
+   "format": "aws_akid",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0233",
+   "format": "aws_akid",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0234",
+   "format": "aws_akid",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0235",
+   "format": "aws_akid",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0236",
+   "format": "aws_akid",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0237",
+   "format": "aws_akid",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0238",
+   "format": "aws_akid",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  },
+  {
+   "base": "s0239",
+   "format": "aws_akid",
+   "quote": "single",
+   "gitleaks_ipynb": true,
+   "gitleaks_py": true,
+   "nbscan_ipynb": true
+  }
+ ]
+}
