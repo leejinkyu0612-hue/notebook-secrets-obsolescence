@@ -1,0 +1,8 @@
+{
+ "n_repos_sampled": 1185,
+ "n_repos_ok": 1185,
+ "n_repos_with_nb": 1183,
+ "n_nb_fetched": 5439,
+ "n_nb_parsed": 5413,
+ "n_nb_llm": 3215
+}

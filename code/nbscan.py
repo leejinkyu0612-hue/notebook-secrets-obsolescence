@@ -29,7 +29,7 @@ SECRET_RULES = [
 ]
 # generic assignment rule: a credential-like variable name assigned a quoted literal
 GENERIC_ASSIGN = re.compile(
-    r"(?i)([A-Za-z_]*(?:api[_\-]?key|apikey|secret|token|access[_\-]?key|auth)[A-Za-z_]*)\s*[\]\)]?\s*[:=]\s*[rbuf]?[\"']([A-Za-z0-9_\-\.]{20,200})[\"']")
+    r"(?i)\b([A-Za-z_]{0,30}(?:api[_\-]?key|apikey|secret|token|access[_\-]?key|auth)[A-Za-z_]{0,30})[\"']?\s*[\]\)]?\s*[:=]\s*[rbuf]?[\"']([A-Za-z0-9_\-\.]{20,200})[\"']")
 PLACEHOLDER = re.compile(r"(?i)(x{4,}|\.\.\.|your|<|>|example|dummy|sample|test|placeholder|insert|replace|here|fake|changeme|redacted|\*{3,}|0{8,}|1234)")
 COMPILED = [(rid, prov, re.compile(rx)) for rid, prov, rx in SECRET_RULES]
 
@@ -114,6 +114,9 @@ def pip_pins(code):
     return pins
 
 
+BINARY_MIME = ("image/", "video/", "audio/", "application/pdf", "application/vnd.jupyter.widget")
+
+
 def _iter_text(obj):
     if isinstance(obj, str):
         yield obj
@@ -124,7 +127,9 @@ def _iter_text(obj):
             for x in obj:
                 yield from _iter_text(x)
     elif isinstance(obj, dict):
-        for v in obj.values():
+        for k, v in obj.items():
+            if isinstance(k, str) and k.startswith(BINARY_MIME):
+                continue  # base64 media payloads are not text (and can match key formats by chance)
             yield from _iter_text(v)
 
 
@@ -190,3 +195,4 @@ def scan_notebook(raw_bytes):
     res["uses_llm_api"] = bool(res["imports_openai"] or lc or res["models"] or re.search(
         r"google\.generativeai|from google import genai|anthropic|langchain|llama_index|ChatOpenAI|OpenAI\(", code))
     return res
+

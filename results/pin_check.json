@@ -1,0 +1,192 @@
+{
+ "langchain==0.0.141": {
+  "installable": false,
+  "wheel": false,
+  "err": " 2.1.1, 2.1.2, 2.1.3, 2.1.4, 2.1.5, 2.1.6, 2.1.7, 2.1.8, 2.1.9, 2.1.10)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for SQLAlchemy<2,>=1"
+ },
+ "langchain==0.0.148": {
+  "installable": false,
+  "wheel": false,
+  "err": " 2.1.1, 2.1.2, 2.1.3, 2.1.4, 2.1.5, 2.1.6, 2.1.7, 2.1.8, 2.1.9, 2.1.10)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for SQLAlchemy<2,>=1"
+ },
+ "langchain==0.0.162": {
+  "installable": false,
+  "wheel": false,
+  "err": ".3, 2.4.4, 2.4.5, 2.4.6, 2.5.0rc1, 2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2,>=1"
+ },
+ "langchain==0.0.173": {
+  "installable": false,
+  "wheel": false,
+  "err": ".3, 2.4.4, 2.4.5, 2.4.6, 2.5.0rc1, 2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2,>=1"
+ },
+ "langchain==0.0.208": {
+  "installable": false,
+  "wheel": false,
+  "err": ".3, 2.4.4, 2.4.5, 2.4.6, 2.5.0rc1, 2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2,>=1"
+ },
+ "langchain==0.0.219": {
+  "installable": false,
+  "wheel": false,
+  "err": ".3, 2.4.4, 2.4.5, 2.4.6, 2.5.0rc1, 2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2,>=1"
+ },
+ "langchain==0.0.222": {
+  "installable": false,
+  "wheel": false,
+  "err": ".3, 2.4.4, 2.4.5, 2.4.6, 2.5.0rc1, 2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2,>=1"
+ },
+ "langchain==0.0.233": {
+  "installable": false,
+  "wheel": false,
+  "err": ".3, 2.4.4, 2.4.5, 2.4.6, 2.5.0rc1, 2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2,>=1"
+ },
+ "langchain==0.0.299": {
+  "installable": false,
+  "wheel": false,
+  "err": ".3, 2.4.4, 2.4.5, 2.4.6, 2.5.0rc1, 2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2,>=1"
+ },
+ "langchain==0.0.304": {
+  "installable": false,
+  "wheel": false,
+  "err": ".3, 2.4.4, 2.4.5, 2.4.6, 2.5.0rc1, 2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2,>=1"
+ },
+ "langchain==0.0.316": {
+  "installable": false,
+  "wheel": false,
+  "err": ".3, 2.4.4, 2.4.5, 2.4.6, 2.5.0rc1, 2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2,>=1"
+ },
+ "langchain==0.0.335": {
+  "installable": false,
+  "wheel": false,
+  "err": ".3, 2.4.4, 2.4.5, 2.4.6, 2.5.0rc1, 2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2,>=1"
+ },
+ "langchain==0.0.340": {
+  "installable": false,
+  "wheel": false,
+  "err": ".3, 2.4.4, 2.4.5, 2.4.6, 2.5.0rc1, 2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2,>=1"
+ },
+ "langchain==0.0.346": {
+  "installable": false,
+  "wheel": false,
+  "err": ".3, 2.4.4, 2.4.5, 2.4.6, 2.5.0rc1, 2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2,>=1"
+ },
+ "langchain==0.1.13": {
+  "installable": false,
+  "wheel": false,
+  "err": ".3, 2.4.4, 2.4.5, 2.4.6, 2.5.0rc1, 2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2,>=1"
+ },
+ "langchain==0.1.20": {
+  "installable": false,
+  "wheel": false,
+  "err": ".3, 2.4.4, 2.4.5, 2.4.6, 2.5.0rc1, 2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2,>=1"
+ },
+ "langchain==0.1.6": {
+  "installable": false,
+  "wheel": false,
+  "err": ".3, 2.4.4, 2.4.5, 2.4.6, 2.5.0rc1, 2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2,>=1"
+ },
+ "langchain==0.2.11": {
+  "installable": false,
+  "wheel": false,
+  "err": "2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2.0.0,>=1.26.0; python_version >= \"3.12\""
+ },
+ "langchain==0.2.5": {
+  "installable": false,
+  "wheel": false,
+  "err": "2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2.0.0,>=1.26.0; python_version >= \"3.12\""
+ },
+ "langchain==0.3.23": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.3.27": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "langchain==0.3.7": {
+  "installable": false,
+  "wheel": false,
+  "err": "2.5.0, 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5)\n\n[notice] A new release of pip is available: 26.0.1 -> 26.3\n[notice] To update, run: C:\\Users\\leeji\\.aside\\runtime\\python\\runtime\\python.exe -m pip install --upgrade pip\nERROR: No matching distribution found for numpy<2.0.0,>=1.26.0; python_version >= \"3.12\""
+ },
+ "langchain>=0.1.11": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai<3": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==0.27.4": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==0.27.7": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==0.27.8": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==0.28": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==0.28.0": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==0.28.1": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==1.107.0": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==1.3.7": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==1.3.8": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==1.58.1": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==1.6.1": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==1.64.0": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==1.72.0": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ },
+ "openai==2.8.1": {
+  "installable": true,
+  "wheel": true,
+  "err": ""
+ }
+}

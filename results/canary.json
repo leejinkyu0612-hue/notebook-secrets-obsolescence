@@ -1,0 +1,681 @@
+{
+ "truth": [
+  {
+   "file": "c000.ipynb",
+   "format": "openai_proj",
+   "loc": "source_code",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": false,
+   "detect_secrets": true
+  },
+  {
+   "file": "c001.ipynb",
+   "format": "openai_proj",
+   "loc": "source_code",
+   "form": "split",
+   "nbscan": false,
+   "nbscan_any": false,
+   "gitleaks": false,
+   "detect_secrets": true
+  },
+  {
+   "file": "c002.ipynb",
+   "format": "openai_proj",
+   "loc": "source_markdown",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c003.ipynb",
+   "format": "openai_proj",
+   "loc": "output",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c004.ipynb",
+   "format": "openai_proj",
+   "loc": "metadata",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c005.ipynb",
+   "format": "openai_legacy",
+   "loc": "source_code",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": false,
+   "detect_secrets": true
+  },
+  {
+   "file": "c006.ipynb",
+   "format": "openai_legacy",
+   "loc": "source_code",
+   "form": "split",
+   "nbscan": false,
+   "nbscan_any": false,
+   "gitleaks": false,
+   "detect_secrets": true
+  },
+  {
+   "file": "c007.ipynb",
+   "format": "openai_legacy",
+   "loc": "source_markdown",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c008.ipynb",
+   "format": "openai_legacy",
+   "loc": "output",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c009.ipynb",
+   "format": "openai_legacy",
+   "loc": "metadata",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c010.ipynb",
+   "format": "anthropic",
+   "loc": "source_code",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": false,
+   "detect_secrets": true
+  },
+  {
+   "file": "c011.ipynb",
+   "format": "anthropic",
+   "loc": "source_code",
+   "form": "split",
+   "nbscan": false,
+   "nbscan_any": false,
+   "gitleaks": false,
+   "detect_secrets": true
+  },
+  {
+   "file": "c012.ipynb",
+   "format": "anthropic",
+   "loc": "source_markdown",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c013.ipynb",
+   "format": "anthropic",
+   "loc": "output",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c014.ipynb",
+   "format": "anthropic",
+   "loc": "metadata",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c015.ipynb",
+   "format": "google_api",
+   "loc": "source_code",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": false,
+   "detect_secrets": true
+  },
+  {
+   "file": "c016.ipynb",
+   "format": "google_api",
+   "loc": "source_code",
+   "form": "split",
+   "nbscan": false,
+   "nbscan_any": false,
+   "gitleaks": false,
+   "detect_secrets": false
+  },
+  {
+   "file": "c017.ipynb",
+   "format": "google_api",
+   "loc": "source_markdown",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c018.ipynb",
+   "format": "google_api",
+   "loc": "output",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c019.ipynb",
+   "format": "google_api",
+   "loc": "metadata",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c020.ipynb",
+   "format": "huggingface",
+   "loc": "source_code",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": false,
+   "detect_secrets": true
+  },
+  {
+   "file": "c021.ipynb",
+   "format": "huggingface",
+   "loc": "source_code",
+   "form": "split",
+   "nbscan": false,
+   "nbscan_any": false,
+   "gitleaks": false,
+   "detect_secrets": false
+  },
+  {
+   "file": "c022.ipynb",
+   "format": "huggingface",
+   "loc": "source_markdown",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c023.ipynb",
+   "format": "huggingface",
+   "loc": "output",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c024.ipynb",
+   "format": "huggingface",
+   "loc": "metadata",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c025.ipynb",
+   "format": "langsmith",
+   "loc": "source_code",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": false,
+   "detect_secrets": false
+  },
+  {
+   "file": "c026.ipynb",
+   "format": "langsmith",
+   "loc": "source_code",
+   "form": "split",
+   "nbscan": false,
+   "nbscan_any": false,
+   "gitleaks": false,
+   "detect_secrets": false
+  },
+  {
+   "file": "c027.ipynb",
+   "format": "langsmith",
+   "loc": "source_markdown",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c028.ipynb",
+   "format": "langsmith",
+   "loc": "output",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c029.ipynb",
+   "format": "langsmith",
+   "loc": "metadata",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c030.ipynb",
+   "format": "tavily",
+   "loc": "source_code",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": false,
+   "detect_secrets": true
+  },
+  {
+   "file": "c031.ipynb",
+   "format": "tavily",
+   "loc": "source_code",
+   "form": "split",
+   "nbscan": false,
+   "nbscan_any": false,
+   "gitleaks": false,
+   "detect_secrets": false
+  },
+  {
+   "file": "c032.ipynb",
+   "format": "tavily",
+   "loc": "source_markdown",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c033.ipynb",
+   "format": "tavily",
+   "loc": "output",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c034.ipynb",
+   "format": "tavily",
+   "loc": "metadata",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c035.ipynb",
+   "format": "groq",
+   "loc": "source_code",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": false,
+   "detect_secrets": true
+  },
+  {
+   "file": "c036.ipynb",
+   "format": "groq",
+   "loc": "source_code",
+   "form": "split",
+   "nbscan": false,
+   "nbscan_any": false,
+   "gitleaks": false,
+   "detect_secrets": true
+  },
+  {
+   "file": "c037.ipynb",
+   "format": "groq",
+   "loc": "source_markdown",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c038.ipynb",
+   "format": "groq",
+   "loc": "output",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c039.ipynb",
+   "format": "groq",
+   "loc": "metadata",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c040.ipynb",
+   "format": "replicate",
+   "loc": "source_code",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": false,
+   "detect_secrets": true
+  },
+  {
+   "file": "c041.ipynb",
+   "format": "replicate",
+   "loc": "source_code",
+   "form": "split",
+   "nbscan": false,
+   "nbscan_any": false,
+   "gitleaks": false,
+   "detect_secrets": false
+  },
+  {
+   "file": "c042.ipynb",
+   "format": "replicate",
+   "loc": "source_markdown",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c043.ipynb",
+   "format": "replicate",
+   "loc": "output",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c044.ipynb",
+   "format": "replicate",
+   "loc": "metadata",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c045.ipynb",
+   "format": "openrouter",
+   "loc": "source_code",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": false,
+   "detect_secrets": false
+  },
+  {
+   "file": "c046.ipynb",
+   "format": "openrouter",
+   "loc": "source_code",
+   "form": "split",
+   "nbscan": false,
+   "nbscan_any": false,
+   "gitleaks": false,
+   "detect_secrets": false
+  },
+  {
+   "file": "c047.ipynb",
+   "format": "openrouter",
+   "loc": "source_markdown",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c048.ipynb",
+   "format": "openrouter",
+   "loc": "output",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": false
+  },
+  {
+   "file": "c049.ipynb",
+   "format": "openrouter",
+   "loc": "metadata",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c050.ipynb",
+   "format": "github_pat",
+   "loc": "source_code",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c051.ipynb",
+   "format": "github_pat",
+   "loc": "source_code",
+   "form": "split",
+   "nbscan": false,
+   "nbscan_any": false,
+   "gitleaks": false,
+   "detect_secrets": false
+  },
+  {
+   "file": "c052.ipynb",
+   "format": "github_pat",
+   "loc": "source_markdown",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c053.ipynb",
+   "format": "github_pat",
+   "loc": "output",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c054.ipynb",
+   "format": "github_pat",
+   "loc": "metadata",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c055.ipynb",
+   "format": "aws_akid",
+   "loc": "source_code",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": false,
+   "detect_secrets": true
+  },
+  {
+   "file": "c056.ipynb",
+   "format": "aws_akid",
+   "loc": "source_code",
+   "form": "split",
+   "nbscan": false,
+   "nbscan_any": false,
+   "gitleaks": false,
+   "detect_secrets": false
+  },
+  {
+   "file": "c057.ipynb",
+   "format": "aws_akid",
+   "loc": "source_markdown",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c058.ipynb",
+   "format": "aws_akid",
+   "loc": "output",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  },
+  {
+   "file": "c059.ipynb",
+   "format": "aws_akid",
+   "loc": "metadata",
+   "form": "single",
+   "nbscan": true,
+   "nbscan_any": true,
+   "gitleaks": true,
+   "detect_secrets": true
+  }
+ ],
+ "summary": {
+  "nbscan_by_loc": {
+   "source_code": "12/24",
+   "source_markdown": "12/12",
+   "output": "12/12",
+   "metadata": "12/12"
+  },
+  "nbscan_by_form": {
+   "single": "48/48",
+   "split": "0/12"
+  },
+  "nbscan_by_format": {
+   "openai_proj": "4/5",
+   "openai_legacy": "4/5",
+   "anthropic": "4/5",
+   "google_api": "4/5",
+   "huggingface": "4/5",
+   "langsmith": "4/5",
+   "tavily": "4/5",
+   "groq": "4/5",
+   "replicate": "4/5",
+   "openrouter": "4/5",
+   "github_pat": "4/5",
+   "aws_akid": "4/5"
+  },
+  "nbscan_total": "48/60",
+  "gitleaks_by_loc": {
+   "source_code": "1/24",
+   "source_markdown": "12/12",
+   "output": "12/12",
+   "metadata": "12/12"
+  },
+  "gitleaks_by_form": {
+   "single": "37/48",
+   "split": "0/12"
+  },
+  "gitleaks_by_format": {
+   "openai_proj": "3/5",
+   "openai_legacy": "3/5",
+   "anthropic": "3/5",
+   "google_api": "3/5",
+   "huggingface": "3/5",
+   "langsmith": "3/5",
+   "tavily": "3/5",
+   "groq": "3/5",
+   "replicate": "3/5",
+   "openrouter": "3/5",
+   "github_pat": "4/5",
+   "aws_akid": "3/5"
+  },
+  "gitleaks_total": "37/60",
+  "detect_secrets_by_loc": {
+   "source_code": "14/24",
+   "source_markdown": "3/12",
+   "output": "3/12",
+   "metadata": "12/12"
+  },
+  "detect_secrets_by_form": {
+   "single": "28/48",
+   "split": "4/12"
+  },
+  "detect_secrets_by_format": {
+   "openai_proj": "3/5",
+   "openai_legacy": "5/5",
+   "anthropic": "3/5",
+   "google_api": "2/5",
+   "huggingface": "2/5",
+   "langsmith": "1/5",
+   "tavily": "2/5",
+   "groq": "3/5",
+   "replicate": "2/5",
+   "openrouter": "1/5",
+   "github_pat": "4/5",
+   "aws_akid": "4/5"
+  },
+  "detect_secrets_total": "32/60"
+ }
+}

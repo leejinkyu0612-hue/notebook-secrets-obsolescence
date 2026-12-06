@@ -1,0 +1,234 @@
+{
+ "rq1_sec_provider_all": {
+  "k": 144,
+  "n": 5413,
+  "p": 0.0266,
+  "lo": 0.0226,
+  "hi": 0.0312
+ },
+ "rq1_sec_provider_llm": {
+  "k": 127,
+  "n": 3215,
+  "p": 0.0395,
+  "lo": 0.0333,
+  "hi": 0.0468
+ },
+ "rq1_sec_any_llm": {
+  "k": 145,
+  "n": 3215,
+  "p": 0.0451,
+  "lo": 0.0385,
+  "hi": 0.0528
+ },
+ "rq1_repos_with_secret": {
+  "k": 86,
+  "n": 1183
+ },
+ "rq1_H1_outside_code_only": {
+  "k": 30,
+  "n": 144,
+  "p": 0.2083,
+  "lo": 0.15,
+  "hi": 0.2818
+ },
+ "rq1_in_output": {
+  "k": 32,
+  "n": 144,
+  "p": 0.2222,
+  "lo": 0.162,
+  "hi": 0.2968
+ },
+ "rq1_providers_notebooks": {
+  "OpenAI": 89,
+  "AWS": 8,
+  "Google": 12,
+  "HuggingFace": 27,
+  "LangChain": 10,
+  "Tavily": 4,
+  "Groq": 8,
+  "Pinecone": 1,
+  "OpenRouter": 2
+ },
+ "rq1_safe_practice_llm": {
+  "k": 2419,
+  "n": 3215,
+  "p": 0.7524,
+  "lo": 0.7372,
+  "hi": 0.767
+ },
+ "H2_logit_secret": {
+  "model": "H2",
+  "n": 3215,
+  "n_clusters": 783,
+  "events": 127,
+  "terms": {
+   "safe_any": {
+    "OR": 0.798,
+    "lo": 0.451,
+    "hi": 1.41,
+    "p": 0.4369
+   },
+   "year_c": {
+    "OR": 0.597,
+    "lo": 0.435,
+    "hi": 0.819,
+    "p": 0.0014
+   },
+   "log_code": {
+    "OR": 1.377,
+    "lo": 0.777,
+    "hi": 2.44,
+    "p": 0.2727
+   },
+   "log_stars": {
+    "OR": 0.933,
+    "lo": 0.681,
+    "hi": 1.277,
+    "p": 0.6651
+   }
+  },
+  "pseudo_r2": 0.0424
+ },
+ "rq2_broken_llm": {
+  "k": 1826,
+  "n": 3215,
+  "p": 0.568,
+  "lo": 0.5508,
+  "hi": 0.585
+ },
+ "rq2_event_types_notebooks": {
+  "model": 1049,
+  "openai_v0": 377,
+  "langchain_v1_import": 1091,
+  "langchain_pin_uninstallable": 47,
+  "assistants_api": 6
+ },
+ "rq2_redirected_only": 50,
+ "rq2_by_year": {
+  "2023": {
+   "k": 742,
+   "n": 777,
+   "p": 0.955,
+   "lo": 0.938,
+   "hi": 0.9674
+  },
+  "2024": {
+   "k": 539,
+   "n": 745,
+   "p": 0.7235,
+   "lo": 0.6903,
+   "hi": 0.7544
+  },
+  "2025": {
+   "k": 440,
+   "n": 956,
+   "p": 0.4603,
+   "lo": 0.4289,
+   "hi": 0.4919
+  },
+  "2026": {
+   "k": 105,
+   "n": 737,
+   "p": 0.1425,
+   "lo": 0.1191,
+   "hi": 0.1696
+  }
+ },
+ "H3_logit_broken": {
+  "model": "H3",
+  "n": 3215,
+  "n_clusters": 783,
+  "events": 1826,
+  "terms": {
+   "year_c": {
+    "OR": 0.127,
+    "lo": 0.097,
+    "hi": 0.165,
+    "p": 0.0
+   },
+   "openai": {
+    "OR": 2.834,
+    "lo": 1.83,
+    "hi": 4.388,
+    "p": 0.0
+   },
+   "langchain": {
+    "OR": 33.122,
+    "lo": 19.248,
+    "hi": 56.997,
+    "p": 0.0
+   },
+   "anthropic": {
+    "OR": 12.081,
+    "lo": 4.62,
+    "hi": 31.589,
+    "p": 0.0
+   },
+   "google": {
+    "OR": 7.708,
+    "lo": 3.516,
+    "hi": 16.901,
+    "p": 0.0
+   },
+   "log_code": {
+    "OR": 1.466,
+    "lo": 1.087,
+    "hi": 1.977,
+    "p": 0.0122
+   },
+   "log_stars": {
+    "OR": 0.975,
+    "lo": 0.847,
+    "hi": 1.122,
+    "p": 0.7253
+   }
+  },
+  "pseudo_r2": 0.5236
+ },
+ "H4_km": {
+  "n": 3215,
+  "events": 1826,
+  "time0_broken": 206,
+  "median_months": 19.15,
+  "break_prob_12m": 0.372,
+  "break_prob_12m_ci": [
+   0.3544,
+   0.3902
+  ]
+ },
+ "H4_logrank_by_year": {
+  "stat": 91.229,
+  "p": 1.1930562898203497e-19,
+  "df": 3
+ },
+ "rq3_flags": {
+  "files": 5413,
+  "nbscan": 144,
+  "gitleaks": 105,
+  "detect_secrets": 656,
+  "jaccard_nb_gl": 0.3245,
+  "jaccard_nb_ds": 0.0458,
+  "jaccard_gl_ds": 0.0326,
+  "only_nbscan": 63,
+  "only_gitleaks": 35,
+  "only_ds": 612,
+  "all3": 15
+ },
+ "rq3_detectsecrets_types_files": {
+  "Base64 High Entropy String": 488,
+  "Secret Keyword": 44,
+  "Hex High Entropy String": 156,
+  "AWS Access Key": 5,
+  "OpenAI Token": 24,
+  "Basic Auth Credentials": 3,
+  "JSON Web Token": 1
+ },
+ "rq3_gitleaks_rules_files": {
+  "generic-api-key": 50,
+  "gcp-api-key": 7,
+  "huggingface-access-token": 13,
+  "openai-api-key": 40,
+  "jwt": 2,
+  "aws-access-token": 3
+ }
+}

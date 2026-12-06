@@ -1,0 +1,40 @@
+{
+ "precision": {
+  "nbscan": {
+   "TP": 38,
+   "FP": 2,
+   "indeterminate": 0,
+   "precision": 0.95,
+   "lo": 0.835,
+   "hi": 0.9862
+  },
+  "gitleaks": {
+   "TP": 29,
+   "FP": 11,
+   "indeterminate": 0,
+   "precision": 0.725,
+   "lo": 0.5716,
+   "hi": 0.8389
+  },
+  "detect_secrets": {
+   "TP": 4,
+   "FP": 35,
+   "indeterminate": 1,
+   "precision": 0.1026,
+   "lo": 0.0406,
+   "hi": 0.2358
+  }
+ },
+ "nbscan_and_gitleaks": 61,
+ "nbscan_not_gitleaks": 83,
+ "code_source_secret_quote_style": {
+  "dq_only": {
+   "notebooks": 62,
+   "gitleaks_detected": 0
+  },
+  "sq_or_other": {
+   "notebooks": 52,
+   "gitleaks_detected": 41
+  }
+ }
+}
