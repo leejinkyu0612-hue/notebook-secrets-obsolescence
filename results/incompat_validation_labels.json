@@ -1,0 +1,707 @@
+{
+ "criteria": "positive valid if the triggering statement is live code that calls the retired model/endpoint or uses the failing import/interface (not a comment, label or display string); negatives checked for retired identifiers or legacy interfaces not caught by the rules",
+ "rater": "single rater, code lines with long tokens masked",
+ "labels": [
+  {
+   "k": 0,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 1,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 2,
+   "stratum": "model",
+   "label": "uncertain (Azure OpenAI deployment; Azure retirement schedule differs)"
+  },
+  {
+   "k": 3,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 4,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 5,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 6,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 7,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 8,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 9,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 10,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 11,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 12,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 13,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 14,
+   "stratum": "model",
+   "label": "false_positive (identifier used as a plot label)"
+  },
+  {
+   "k": 15,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 16,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 17,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 18,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 19,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 20,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 21,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 22,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 23,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 24,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 25,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 26,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 27,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 28,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 29,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 30,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 31,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 32,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 33,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 34,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 35,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 36,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 37,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 38,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 39,
+   "stratum": "model",
+   "label": "valid"
+  },
+  {
+   "k": 40,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 41,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 42,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 43,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 44,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 45,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 46,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 47,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 48,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 49,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 50,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 51,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 52,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 53,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 54,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 55,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 56,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 57,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 58,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 59,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 60,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 61,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 62,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 63,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 64,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 65,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 66,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 67,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 68,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 69,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 70,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 71,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 72,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 73,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 74,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 75,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 76,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 77,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 78,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 79,
+   "stratum": "langchain_v1_import",
+   "label": "valid"
+  },
+  {
+   "k": 80,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 81,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 82,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 83,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 84,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 85,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 86,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 87,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 88,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 89,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 90,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 91,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 92,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 93,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 94,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 95,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 96,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 97,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 98,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 99,
+   "stratum": "openai_v0",
+   "label": "valid"
+  },
+  {
+   "k": 100,
+   "stratum": "assistants_api",
+   "label": "valid"
+  },
+  {
+   "k": 101,
+   "stratum": "assistants_api",
+   "label": "valid"
+  },
+  {
+   "k": 102,
+   "stratum": "assistants_api",
+   "label": "valid"
+  },
+  {
+   "k": 103,
+   "stratum": "assistants_api",
+   "label": "valid"
+  },
+  {
+   "k": 104,
+   "stratum": "assistants_api",
+   "label": "valid"
+  },
+  {
+   "k": 105,
+   "stratum": "assistants_api",
+   "label": "valid"
+  },
+  {
+   "k": 106,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 107,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 108,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 109,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 110,
+   "stratum": "none",
+   "label": "missed (Vertex AI PaLM model text-bison@001 not covered by the retirement table)"
+  },
+  {
+   "k": 111,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 112,
+   "stratum": "none",
+   "label": "indeterminate (model supplied through a variable)"
+  },
+  {
+   "k": 113,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 114,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 115,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 116,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 117,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 118,
+   "stratum": "none",
+   "label": "indeterminate (model supplied through a variable)"
+  },
+  {
+   "k": 119,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 120,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 121,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 122,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 123,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 124,
+   "stratum": "none",
+   "label": "indeterminate (model supplied through a variable)"
+  },
+  {
+   "k": 125,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 126,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 127,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 128,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 129,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 130,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 131,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 132,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 133,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 134,
+   "stratum": "none",
+   "label": "no_issue_found"
+  },
+  {
+   "k": 135,
+   "stratum": "none",
+   "label": "no_issue_found"
+  }
+ ],
+ "summary": {
+  "model": {
+   "valid": 38,
+   "uncertain": 1,
+   "false_positive": 1
+  },
+  "langchain_v1_import": {
+   "valid": 40
+  },
+  "openai_v0": {
+   "valid": 20
+  },
+  "assistants_api": {
+   "valid": 6
+  },
+  "none": {
+   "no_issue_found": 26,
+   "missed": 1,
+   "indeterminate": 3
+  }
+ }
+}

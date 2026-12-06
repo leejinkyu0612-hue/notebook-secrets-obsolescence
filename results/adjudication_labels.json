@@ -1,0 +1,730 @@
+{
+ "codebook": {
+  "TP": "A credential-shaped string (provider format, or a high-entropy literal) in a credential context: assigned to or printed as an API key/token/secret variable, environment variable or api_key parameter, embedded in an authenticated URL, or listed as a key; not a placeholder. Commented-out keys count as TP (still exposed).",
+  "FP": "Not a credential: base64 media payloads, notebook/cell/request/completion identifiers, content hashes, UUIDs used as object or dictionary keys without an API/secret qualifier, class or model names, URLs with share tokens of document links, instructional placeholders such as 'sk-...' or short example values, matches embedded inside other encoded blobs.",
+  "IND": "Context cannot be located from the report (e.g., single-line minified notebook where the tool reports line 1 only)."
+ },
+ "labeler": "single labeler following the codebook on masked contexts (values never displayed); gitleaks items re-located with exact column positions",
+ "labels": [
+  {
+   "idx": 0,
+   "tool": "nbscan",
+   "file": "1ed8a3ab00dc39a1.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 1,
+   "tool": "nbscan",
+   "file": "7f6e74d0e50b7298.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 2,
+   "tool": "nbscan",
+   "file": "b45386d95e16dcf7.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 3,
+   "tool": "nbscan",
+   "file": "f4c177605fc82e2f.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 4,
+   "tool": "nbscan",
+   "file": "36bcafa4c99c4d80.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 5,
+   "tool": "nbscan",
+   "file": "fbc6e851fdd41df9.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 6,
+   "tool": "nbscan",
+   "file": "6e5b695c2f72079d.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 7,
+   "tool": "nbscan",
+   "file": "b727823122e00cb5.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 8,
+   "tool": "nbscan",
+   "file": "4f9adbeda590b477.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 9,
+   "tool": "nbscan",
+   "file": "0c7e5d9a4b7f6954.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 10,
+   "tool": "nbscan",
+   "file": "92aed792833b0382.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 11,
+   "tool": "nbscan",
+   "file": "e00978f774844bf9.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 12,
+   "tool": "nbscan",
+   "file": "2e44b586556a7555.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 13,
+   "tool": "nbscan",
+   "file": "166ee24cb971d0d2.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 14,
+   "tool": "nbscan",
+   "file": "4c4aba0c61548376.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 15,
+   "tool": "nbscan",
+   "file": "02340cac86cd57f1.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 16,
+   "tool": "nbscan",
+   "file": "8d3c7d9a9974da3f.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 17,
+   "tool": "nbscan",
+   "file": "02588d741f3d09c6.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 18,
+   "tool": "nbscan",
+   "file": "135821454f1aa674.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 19,
+   "tool": "nbscan",
+   "file": "22c84fd3444b7f6f.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 20,
+   "tool": "nbscan",
+   "file": "aafd565c2dacad79.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 21,
+   "tool": "nbscan",
+   "file": "319dce2a181c25fd.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 22,
+   "tool": "nbscan",
+   "file": "cdeb8168c943502e.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 23,
+   "tool": "nbscan",
+   "file": "c86b3dfe6de880cc.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 24,
+   "tool": "nbscan",
+   "file": "83466106c5ad4127.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 25,
+   "tool": "nbscan",
+   "file": "4bb8879868a4953b.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 26,
+   "tool": "nbscan",
+   "file": "f9e13d3810222a0e.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 27,
+   "tool": "nbscan",
+   "file": "7b83746d35edf864.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 28,
+   "tool": "nbscan",
+   "file": "30ce16768a1d3103.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 29,
+   "tool": "nbscan",
+   "file": "6a13bd5d8fab2a7e.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 30,
+   "tool": "nbscan",
+   "file": "5d134d9d0ac42e16.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 31,
+   "tool": "nbscan",
+   "file": "cd79188a5e957249.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 32,
+   "tool": "nbscan",
+   "file": "6bb319ad90ac337f.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 33,
+   "tool": "nbscan",
+   "file": "b68dfb98fe6fd64e.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 34,
+   "tool": "nbscan",
+   "file": "6073321bd31c1051.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 35,
+   "tool": "nbscan",
+   "file": "8b5620626f10f0ad.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 36,
+   "tool": "nbscan",
+   "file": "f21311f422f3a45b.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 37,
+   "tool": "nbscan",
+   "file": "f620d0f24136a2cc.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 38,
+   "tool": "nbscan",
+   "file": "2ece2ac48e82a416.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 39,
+   "tool": "nbscan",
+   "file": "d69d0cde9ed0c349.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 40,
+   "tool": "gitleaks",
+   "file": "65e506cee39754e7.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 41,
+   "tool": "gitleaks",
+   "file": "4326a08eaf81b00a.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 42,
+   "tool": "gitleaks",
+   "file": "a1ba6fe4e8a350c1.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 43,
+   "tool": "gitleaks",
+   "file": "972de49b67385304.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 44,
+   "tool": "gitleaks",
+   "file": "6e5a74fa6481a84f.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 45,
+   "tool": "gitleaks",
+   "file": "b3f777be11044dd2.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 46,
+   "tool": "gitleaks",
+   "file": "83466106c5ad4127.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 47,
+   "tool": "gitleaks",
+   "file": "617827499ff890a2.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 48,
+   "tool": "gitleaks",
+   "file": "f9e13d3810222a0e.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 49,
+   "tool": "gitleaks",
+   "file": "0f9c4afb327a641b.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 50,
+   "tool": "gitleaks",
+   "file": "9f29f710fd8ee47c.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 51,
+   "tool": "gitleaks",
+   "file": "fb310a1a31b6d237.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 52,
+   "tool": "gitleaks",
+   "file": "a1bba8b50baed1c7.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 53,
+   "tool": "gitleaks",
+   "file": "39edb8bc52a5be36.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 54,
+   "tool": "gitleaks",
+   "file": "0463ef0758ec1737.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 55,
+   "tool": "gitleaks",
+   "file": "ce65cbef07eb3f6a.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 56,
+   "tool": "gitleaks",
+   "file": "5b22e08f4546b61e.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 57,
+   "tool": "gitleaks",
+   "file": "ad8ff87c390903ec.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 58,
+   "tool": "gitleaks",
+   "file": "e464a44d5743b518.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 59,
+   "tool": "gitleaks",
+   "file": "b45386d95e16dcf7.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 60,
+   "tool": "gitleaks",
+   "file": "014c6189ca2c5cb6.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 61,
+   "tool": "gitleaks",
+   "file": "8d3c7d9a9974da3f.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 62,
+   "tool": "gitleaks",
+   "file": "4d6a3430ab19149f.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 63,
+   "tool": "gitleaks",
+   "file": "5a579abad8a5f0df.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 64,
+   "tool": "gitleaks",
+   "file": "dc4614866e58a376.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 65,
+   "tool": "gitleaks",
+   "file": "4fe92d1707e8c7bb.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 66,
+   "tool": "gitleaks",
+   "file": "c7dabdab8ee527c7.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 67,
+   "tool": "gitleaks",
+   "file": "3839b4bc5f6952b7.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 68,
+   "tool": "gitleaks",
+   "file": "477779af3077df84.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 69,
+   "tool": "gitleaks",
+   "file": "03014c96f57a90fb.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 70,
+   "tool": "gitleaks",
+   "file": "db182f7707d93c9a.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 71,
+   "tool": "gitleaks",
+   "file": "64e5ad2ecc2c7bbd.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 72,
+   "tool": "gitleaks",
+   "file": "166ee24cb971d0d2.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 73,
+   "tool": "gitleaks",
+   "file": "2ece2ac48e82a416.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 74,
+   "tool": "gitleaks",
+   "file": "749a201e65e25ddf.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 75,
+   "tool": "gitleaks",
+   "file": "c67319b33367668c.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 76,
+   "tool": "gitleaks",
+   "file": "f21311f422f3a45b.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 77,
+   "tool": "gitleaks",
+   "file": "0b8d11046726865b.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 78,
+   "tool": "gitleaks",
+   "file": "fbc6e851fdd41df9.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 79,
+   "tool": "gitleaks",
+   "file": "00f91d89957474e4.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 80,
+   "tool": "detect_secrets",
+   "file": "ecc887b8ac45e7ed.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 81,
+   "tool": "detect_secrets",
+   "file": "73a475d394be9152.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 82,
+   "tool": "detect_secrets",
+   "file": "16dff88e54b84441.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 83,
+   "tool": "detect_secrets",
+   "file": "392f6b2541cdbeee.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 84,
+   "tool": "detect_secrets",
+   "file": "7f889f5ec9750484.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 85,
+   "tool": "detect_secrets",
+   "file": "9bbfcafa485c7586.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 86,
+   "tool": "detect_secrets",
+   "file": "7320062433c1819e.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 87,
+   "tool": "detect_secrets",
+   "file": "ccde4a90f93a88ad.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 88,
+   "tool": "detect_secrets",
+   "file": "b88ae30f6ad8f787.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 89,
+   "tool": "detect_secrets",
+   "file": "ba72c72626a7b943.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 90,
+   "tool": "detect_secrets",
+   "file": "9441729d8a9520cb.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 91,
+   "tool": "detect_secrets",
+   "file": "36157f86c9e9e4c9.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 92,
+   "tool": "detect_secrets",
+   "file": "485b37d6558cdcee.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 93,
+   "tool": "detect_secrets",
+   "file": "ace0c153c6e762bb.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 94,
+   "tool": "detect_secrets",
+   "file": "a56d05a035ec5aeb.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 95,
+   "tool": "detect_secrets",
+   "file": "30ce16768a1d3103.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 96,
+   "tool": "detect_secrets",
+   "file": "fb99cc96360a0e6e.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 97,
+   "tool": "detect_secrets",
+   "file": "2763bf378f04b9b6.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 98,
+   "tool": "detect_secrets",
+   "file": "59b2e7d899c3c185.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 99,
+   "tool": "detect_secrets",
+   "file": "8b5620626f10f0ad.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 100,
+   "tool": "detect_secrets",
+   "file": "de76ce137f81e2f6.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 101,
+   "tool": "detect_secrets",
+   "file": "1fbd711c6709c9ff.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 102,
+   "tool": "detect_secrets",
+   "file": "060e9057522feab5.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 103,
+   "tool": "detect_secrets",
+   "file": "83448719498cb94f.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 104,
+   "tool": "detect_secrets",
+   "file": "81b7c49af2c58f2c.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 105,
+   "tool": "detect_secrets",
+   "file": "11befd645f81d7b8.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 106,
+   "tool": "detect_secrets",
+   "file": "23a7c1f44bed0712.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 107,
+   "tool": "detect_secrets",
+   "file": "981d54b62aa7cbfb.ipynb",
+   "label": "IND"
+  },
+  {
+   "idx": 108,
+   "tool": "detect_secrets",
+   "file": "0a90003b72f64f43.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 109,
+   "tool": "detect_secrets",
+   "file": "2cdbccf1e9712d76.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 110,
+   "tool": "detect_secrets",
+   "file": "ac8c70d2bc9554f7.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 111,
+   "tool": "detect_secrets",
+   "file": "10d461a2362d5177.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 112,
+   "tool": "detect_secrets",
+   "file": "45b6f5d81f047b77.ipynb",
+   "label": "TP"
+  },
+  {
+   "idx": 113,
+   "tool": "detect_secrets",
+   "file": "241a05846e5c1cde.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 114,
+   "tool": "detect_secrets",
+   "file": "071653a6bc697790.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 115,
+   "tool": "detect_secrets",
+   "file": "48ac1777b053ecf3.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 116,
+   "tool": "detect_secrets",
+   "file": "8698d59a1dc4887e.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 117,
+   "tool": "detect_secrets",
+   "file": "e15349e073fe6764.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 118,
+   "tool": "detect_secrets",
+   "file": "f0cbff6ac2874366.ipynb",
+   "label": "FP"
+  },
+  {
+   "idx": 119,
+   "tool": "detect_secrets",
+   "file": "3001794426eec30b.ipynb",
+   "label": "FP"
+  }
+ ]
+}

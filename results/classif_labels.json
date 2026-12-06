@@ -1,0 +1,251 @@
+{
+ "criteria": "instructional_material = course, tutorial, workshop, lecture or bootcamp material published for others; learner_coursework = a learner's notebooks or projects from a named course; not_instructional = application or experiment without teaching purpose; judged from repository name, description and topics",
+ "labels": [
+  {
+   "i": 0,
+   "label": "instructional_material"
+  },
+  {
+   "i": 1,
+   "label": "learner_coursework"
+  },
+  {
+   "i": 2,
+   "label": "learner_coursework"
+  },
+  {
+   "i": 3,
+   "label": "instructional_material"
+  },
+  {
+   "i": 4,
+   "label": "learner_coursework"
+  },
+  {
+   "i": 5,
+   "label": "instructional_material"
+  },
+  {
+   "i": 6,
+   "label": "not_instructional"
+  },
+  {
+   "i": 7,
+   "label": "instructional_material"
+  },
+  {
+   "i": 8,
+   "label": "instructional_material"
+  },
+  {
+   "i": 9,
+   "label": "instructional_material"
+  },
+  {
+   "i": 10,
+   "label": "instructional_material"
+  },
+  {
+   "i": 11,
+   "label": "instructional_material"
+  },
+  {
+   "i": 12,
+   "label": "instructional_material"
+  },
+  {
+   "i": 13,
+   "label": "instructional_material"
+  },
+  {
+   "i": 14,
+   "label": "learner_coursework"
+  },
+  {
+   "i": 15,
+   "label": "instructional_material"
+  },
+  {
+   "i": 16,
+   "label": "instructional_material"
+  },
+  {
+   "i": 17,
+   "label": "learner_coursework"
+  },
+  {
+   "i": 18,
+   "label": "instructional_material"
+  },
+  {
+   "i": 19,
+   "label": "instructional_material"
+  },
+  {
+   "i": 20,
+   "label": "instructional_material"
+  },
+  {
+   "i": 21,
+   "label": "instructional_material"
+  },
+  {
+   "i": 22,
+   "label": "instructional_material"
+  },
+  {
+   "i": 23,
+   "label": "instructional_material"
+  },
+  {
+   "i": 24,
+   "label": "instructional_material"
+  },
+  {
+   "i": 25,
+   "label": "instructional_material"
+  },
+  {
+   "i": 26,
+   "label": "unclear"
+  },
+  {
+   "i": 27,
+   "label": "learner_coursework"
+  },
+  {
+   "i": 28,
+   "label": "instructional_material"
+  },
+  {
+   "i": 29,
+   "label": "instructional_material"
+  },
+  {
+   "i": 30,
+   "label": "instructional_material"
+  },
+  {
+   "i": 31,
+   "label": "instructional_material"
+  },
+  {
+   "i": 32,
+   "label": "learner_coursework"
+  },
+  {
+   "i": 33,
+   "label": "learner_coursework"
+  },
+  {
+   "i": 34,
+   "label": "learner_coursework"
+  },
+  {
+   "i": 35,
+   "label": "instructional_material"
+  },
+  {
+   "i": 36,
+   "label": "learner_coursework"
+  },
+  {
+   "i": 37,
+   "label": "instructional_material"
+  },
+  {
+   "i": 38,
+   "label": "instructional_material"
+  },
+  {
+   "i": 39,
+   "label": "not_instructional"
+  },
+  {
+   "i": 40,
+   "label": "instructional_material"
+  },
+  {
+   "i": 41,
+   "label": "instructional_material"
+  },
+  {
+   "i": 42,
+   "label": "instructional_material"
+  },
+  {
+   "i": 43,
+   "label": "instructional_material"
+  },
+  {
+   "i": 44,
+   "label": "learner_coursework"
+  },
+  {
+   "i": 45,
+   "label": "instructional_material"
+  },
+  {
+   "i": 46,
+   "label": "instructional_material"
+  },
+  {
+   "i": 47,
+   "label": "instructional_material"
+  },
+  {
+   "i": 48,
+   "label": "instructional_material"
+  },
+  {
+   "i": 49,
+   "label": "instructional_material"
+  },
+  {
+   "i": 50,
+   "label": "instructional_material"
+  },
+  {
+   "i": 51,
+   "label": "instructional_material"
+  },
+  {
+   "i": 52,
+   "label": "learner_coursework"
+  },
+  {
+   "i": 53,
+   "label": "instructional_material"
+  },
+  {
+   "i": 54,
+   "label": "instructional_material"
+  },
+  {
+   "i": 55,
+   "label": "instructional_material"
+  },
+  {
+   "i": 56,
+   "label": "instructional_material"
+  },
+  {
+   "i": 57,
+   "label": "instructional_material"
+  },
+  {
+   "i": 58,
+   "label": "instructional_material"
+  },
+  {
+   "i": 59,
+   "label": "instructional_material"
+  }
+ ],
+ "counts": {
+  "instructional_material": 45,
+  "learner_coursework": 12,
+  "not_instructional": 2,
+  "unclear": 1
+ }
+}

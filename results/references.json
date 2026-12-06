@@ -1,0 +1,708 @@
+{
+ "Meli2019": {
+  "doi": "10.14722/ndss.2019.23418",
+  "authors": [
+   "Meli M",
+   "McNiece MR",
+   "Reaves B"
+  ],
+  "year": 2019,
+  "title": "How Bad Can It Git? Characterizing Secret Leakage in Public GitHub Repositories",
+  "venue": "Proceedings 2019 Network and Distributed System Security Symposium",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "ok": true
+ },
+ "Basak2023b": {
+  "doi": "10.1109/MSR59073.2023.00053",
+  "authors": [
+   "Basak SK",
+   "Neil L",
+   "Reaves B",
+   "Williams L"
+  ],
+  "year": 2023,
+  "title": "SecretBench: A Dataset of Software Secrets",
+  "venue": "2023 IEEE/ACM 20th International Conference on Mining Software Repositories (MSR)",
+  "volume": "",
+  "issue": "",
+  "pages": "347-351",
+  "ok": true
+ },
+ "Basak2022": {
+  "doi": "10.1109/SecDev53368.2022.00026",
+  "authors": [
+   "Basak SK",
+   "Neil L",
+   "Reaves B",
+   "Williams L"
+  ],
+  "year": 2022,
+  "title": "What are the Practices for Secret Management in Software Artifacts?",
+  "venue": "2022 IEEE Secure Development Conference (SecDev)",
+  "volume": "",
+  "issue": "",
+  "pages": "69-76",
+  "ok": true
+ },
+ "Basak2023a": {
+  "doi": "10.1109/ESEM56168.2023.10304853",
+  "authors": [
+   "Basak SK",
+   "Cox J",
+   "Reaves B",
+   "Williams L"
+  ],
+  "year": 2023,
+  "title": "A Comparative Study of Software Secrets Reporting by Secret Detection Tools",
+  "venue": "2023 ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM)",
+  "volume": "",
+  "issue": "",
+  "pages": "1-12",
+  "ok": true
+ },
+ "Basak2023c": {
+  "doi": "10.1109/ICSE48619.2023.00141",
+  "authors": [
+   "Basak SK",
+   "Neil L",
+   "Reaves B",
+   "Williams L"
+  ],
+  "year": 2023,
+  "title": "What Challenges Do Developers Face About Checked-in Secrets in Software Artifacts?",
+  "venue": "2023 IEEE/ACM 45th International Conference on Software Engineering (ICSE)",
+  "volume": "",
+  "issue": "",
+  "pages": "1635-1647",
+  "ok": true
+ },
+ "Huang2024": {
+  "doi": "10.1145/3660818",
+  "authors": [
+   "Huang Y",
+   "Li Y",
+   "Wu W",
+   "Zhang J",
+   "Lyu MR"
+  ],
+  "year": 2024,
+  "title": "Your Code Secret Belongs to Me: Neural Code Completion Tools Can Memorize Hard-Coded Credentials",
+  "venue": "Proceedings of the ACM on Software Engineering",
+  "volume": "1",
+  "issue": "FSE",
+  "pages": "2515-2537",
+  "ok": true
+ },
+ "Yun2026": {
+  "doi": "10.1145/3744916.3773117",
+  "authors": [
+   "Yun S",
+   "Zhang Y",
+   "Shi Z",
+   "Wang L",
+   "Wang Y",
+   "Bai Y"
+  ],
+  "year": 2026,
+  "title": "A Large-Scale Empirical Study of Secret Key Leakage in Hugging Face Spaces",
+  "venue": "Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering",
+  "volume": "",
+  "issue": "",
+  "pages": "1520-1531",
+  "ok": true
+ },
+ "Zhou2025": {
+  "doi": "10.1109/SP61157.2025.00122",
+  "authors": [
+   "Zhou J",
+   "Zhang Z",
+   "Ying L",
+   "Chai H",
+   "Cao J",
+   "Duan H"
+  ],
+  "year": 2025,
+  "title": "Hey, Your Secrets Leaked! Detecting and Characterizing Secret Leakage in the Wild",
+  "venue": "2025 IEEE Symposium on Security and Privacy (SP)",
+  "volume": "",
+  "issue": "",
+  "pages": "449-467",
+  "ok": true
+ },
+ "Pimentel2019": {
+  "doi": "10.1109/MSR.2019.00077",
+  "authors": [
+   "Pimentel JF",
+   "Murta L",
+   "Braganholo V",
+   "Freire J"
+  ],
+  "year": 2019,
+  "title": "A Large-Scale Study About Quality and Reproducibility of Jupyter Notebooks",
+  "venue": "2019 IEEE/ACM 16th International Conference on Mining Software Repositories (MSR)",
+  "volume": "",
+  "issue": "",
+  "pages": "507-517",
+  "ok": true
+ },
+ "Pimentel2021": {
+  "doi": "10.1007/s10664-021-09961-9",
+  "authors": [
+   "Pimentel JF",
+   "Murta L",
+   "Braganholo V",
+   "Freire J"
+  ],
+  "year": 2021,
+  "title": "Understanding and improving the quality and reproducibility of Jupyter notebooks",
+  "venue": "Empirical Software Engineering",
+  "volume": "26",
+  "issue": "4",
+  "pages": "65",
+  "ok": true
+ },
+ "Rule2018": {
+  "doi": "10.1145/3173574.3173606",
+  "authors": [
+   "Rule A",
+   "Tabard A",
+   "Hollan JD"
+  ],
+  "year": 2018,
+  "title": "Exploration and Explanation in Computational Notebooks",
+  "venue": "Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems",
+  "volume": "",
+  "issue": "",
+  "pages": "1-12",
+  "ok": true
+ },
+ "Wang2021": {
+  "doi": "10.1109/ICSE43902.2021.00144",
+  "authors": [
+   "Wang J",
+   "Li L",
+   "Zeller A"
+  ],
+  "year": 2021,
+  "title": "Restoring Execution Environments of Jupyter Notebooks",
+  "venue": "2021 IEEE/ACM 43rd International Conference on Software Engineering (ICSE)",
+  "volume": "",
+  "issue": "",
+  "pages": "1622-1633",
+  "ok": true
+ },
+ "Grotov2022": {
+  "doi": "10.1145/3524842.3528447",
+  "authors": [
+   "Grotov K",
+   "Titov S",
+   "Sotnikov V",
+   "Golubev Y",
+   "Bryksin T"
+  ],
+  "year": 2022,
+  "title": "A large-scale comparison of Python code in Jupyter notebooks and scripts",
+  "venue": "Proceedings of the 19th International Conference on Mining Software Repositories",
+  "volume": "",
+  "issue": "",
+  "pages": "353-364",
+  "ok": true
+ },
+ "Samuel2024": {
+  "doi": "10.1093/gigascience/giad113",
+  "authors": [
+   "Samuel S",
+   "Mietchen D"
+  ],
+  "year": 2024,
+  "title": "Computational reproducibility of Jupyter notebooks from biomedical publications",
+  "venue": "GigaScience",
+  "volume": "13",
+  "issue": "",
+  "pages": "giad113",
+  "ok": true
+ },
+ "DeSantana2024": {
+  "doi": "10.1145/3641539",
+  "authors": [
+   "De Santana TL",
+   "Neto PADMS",
+   "De Almeida ES",
+   "Ahmed I"
+  ],
+  "year": 2024,
+  "title": "Bug Analysis in Jupyter Notebook Projects: An Empirical Study",
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "volume": "33",
+  "issue": "4",
+  "pages": "1-34",
+  "ok": true
+ },
+ "Wang2025b": {
+  "doi": "10.1109/TSE.2025.3574500",
+  "authors": [
+   "Wang Y",
+   "Meijer W",
+   "López JAH",
+   "Nilsson U",
+   "Varró D"
+  ],
+  "year": 2025,
+  "title": "Why Do Machine Learning Notebooks Crash? An Empirical Study on Public Python Jupyter Notebooks",
+  "venue": "IEEE Transactions on Software Engineering",
+  "volume": "51",
+  "issue": "7",
+  "pages": "2181-2196",
+  "ok": true
+ },
+ "Nguyen2025": {
+  "doi": "10.1109/MSR66628.2025.00070",
+  "authors": [
+   "Nguyen T",
+   "Gill W",
+   "Gulzar MA"
+  ],
+  "year": 2025,
+  "title": "Are the Majority of Public Computational Notebooks Pathologically Non-Executable?",
+  "venue": "2025 IEEE/ACM 22nd International Conference on Mining Software Repositories (MSR)",
+  "volume": "",
+  "issue": "",
+  "pages": "396-407",
+  "ok": true
+ },
+ "Quaranta2022": {
+  "doi": "10.1145/3522664.3528612",
+  "authors": [
+   "Quaranta L",
+   "Calefato F",
+   "Lanubile F"
+  ],
+  "year": 2022,
+  "title": "Pynblint",
+  "venue": "Proceedings of the 1st International Conference on AI Engineering: Software Engineering for AI",
+  "volume": "",
+  "issue": "",
+  "pages": "48-49",
+  "ok": true
+ },
+ "Angermeir2026": {
+  "doi": "10.1145/3744916.3773207",
+  "authors": [
+   "Angermeir F",
+   "Amougou M",
+   "Kreitz M",
+   "Bauer A",
+   "Linhuber M",
+   "Fucci D",
+   "Moyon F",
+   "Mendez D",
+   "Tony G"
+  ],
+  "year": 2026,
+  "title": "Reflections on the Reproducibility of Commercial LLM Performance in Empirical Software Engineering Studies",
+  "venue": "Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering",
+  "volume": "",
+  "issue": "",
+  "pages": "1147-1159",
+  "ok": true
+ },
+ "Sawant2018": {
+  "doi": "10.1007/s10664-017-9554-9",
+  "authors": [
+   "Sawant AA",
+   "Robbes R",
+   "Bacchelli A"
+  ],
+  "year": 2018,
+  "title": "On the reaction to deprecation of clients of 4 + 1 popular Java APIs and the JDK",
+  "venue": "Empirical Software Engineering",
+  "volume": "23",
+  "issue": "4",
+  "pages": "2158-2197",
+  "ok": true
+ },
+ "Brito2018": {
+  "doi": "10.1109/SANER.2018.8330214",
+  "authors": [
+   "Brito A",
+   "Xavier L",
+   "Hora A",
+   "Valente MT"
+  ],
+  "year": 2018,
+  "title": "Why and how Java developers break APIs",
+  "venue": "2018 IEEE 25th International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+  "volume": "",
+  "issue": "",
+  "pages": "255-265",
+  "ok": true
+ },
+ "Robbes2012": {
+  "doi": "10.1145/2393596.2393662",
+  "authors": [
+   "Robbes R",
+   "Lungu M",
+   "Röthlisberger D"
+  ],
+  "year": 2012,
+  "title": "How do developers react to API deprecation?",
+  "venue": "Proceedings of the ACM SIGSOFT 20th International Symposium on the Foundations of Software Engineering",
+  "volume": "",
+  "issue": "",
+  "pages": "1-11",
+  "ok": true
+ },
+ "Wang2025a": {
+  "doi": "10.1109/ICSE55347.2025.00245",
+  "authors": [
+   "Wang C",
+   "Huang K",
+   "Zhang J",
+   "Feng Y",
+   "Zhang L",
+   "Liu Y",
+   "Peng X"
+  ],
+  "year": 2025,
+  "title": "LLMs Meet Library Evolution: Evaluating Deprecated API Usage in LLM-Based Code Completion",
+  "venue": "2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)",
+  "volume": "",
+  "issue": "",
+  "pages": "885-897",
+  "ok": true
+ },
+ "Maddula2026": {
+  "doi": "10.21203/rs.3.rs-11603167/v1",
+  "authors": [
+   "Maddula RK"
+  ],
+  "year": 2026,
+  "title": "Moving Fast and Breaking Clients? An Empirical Study of API Breaking Changes in Python LLM SDKs and Agent Frameworks",
+  "venue": "Springer Science and Business Media LLC",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "ok": true
+ },
+ "Chen2025": {
+  "doi": "10.1145/3715007",
+  "authors": [
+   "Chen X",
+   "Gao C",
+   "Chen C",
+   "Zhang G",
+   "Liu Y"
+  ],
+  "year": 2025,
+  "title": "An Empirical Study on Challenges for LLM Application Developers",
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "volume": "34",
+  "issue": "7",
+  "pages": "1-37",
+  "ok": true
+ },
+ "Ma2024": {
+  "doi": "10.1145/3644815.3644950",
+  "authors": [
+   "Ma W",
+   "Yang C",
+   "Kästner C"
+  ],
+  "year": 2024,
+  "title": "(Why) Is My Prompt Getting Worse? Rethinking Regression Testing for Evolving LLM APIs",
+  "venue": "Proceedings of the IEEE/ACM 3rd International Conference on AI Engineering - Software Engineering for AI",
+  "volume": "",
+  "issue": "",
+  "pages": "166-171",
+  "ok": true
+ },
+ "Wang2025c": {
+  "doi": "10.1145/3708531",
+  "authors": [
+   "Wang S",
+   "Zhao Y",
+   "Hou X",
+   "Wang H"
+  ],
+  "year": 2025,
+  "title": "Large Language Model Supply Chain: A Research Agenda",
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "volume": "34",
+  "issue": "5",
+  "pages": "1-46",
+  "ok": true
+ },
+ "Zhu2021": {
+  "doi": "10.1109/ASE51524.2021.9678889",
+  "authors": [
+   "Zhu C",
+   "Saha RK",
+   "Prasad MR",
+   "Khurshid S"
+  ],
+  "year": 2021,
+  "title": "Restoring the Executability of Jupyter Notebooks by Automatic Upgrade of Deprecated APIs",
+  "venue": "2021 36th IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+  "volume": "",
+  "issue": "",
+  "pages": "240-252",
+  "ok": true
+ },
+ "Zhang2021": {
+  "doi": "10.1109/TSE.2019.2906315",
+  "authors": [
+   "Zhang H",
+   "Wang S",
+   "Chen TH",
+   "Zou Y",
+   "Hassan AE"
+  ],
+  "year": 2021,
+  "title": "An Empirical Study of Obsolete Answers on Stack Overflow",
+  "venue": "IEEE Transactions on Software Engineering",
+  "volume": "47",
+  "issue": "4",
+  "pages": "850-862",
+  "ok": true
+ },
+ "Ragkhitwetsagul2021": {
+  "doi": "10.1109/TSE.2019.2900307",
+  "authors": [
+   "Ragkhitwetsagul C",
+   "Krinke J",
+   "Paixao M",
+   "Bianco G",
+   "Oliveto R"
+  ],
+  "year": 2021,
+  "title": "Toxic Code Snippets on Stack Overflow",
+  "venue": "IEEE Transactions on Software Engineering",
+  "volume": "47",
+  "issue": "3",
+  "pages": "560-581",
+  "ok": true
+ },
+ "Rule2019": {
+  "doi": "10.1371/journal.pcbi.1007007",
+  "authors": [
+   "Rule A",
+   "Birmingham A",
+   "Zuniga C",
+   "Altintas I",
+   "Huang SC",
+   "Knight R",
+   "Moshiri N",
+   "Nguyen MH",
+   "Rosenthal SB",
+   "Pérez F",
+   "Rose PW"
+  ],
+  "year": 2019,
+  "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks",
+  "venue": "PLOS Computational Biology",
+  "volume": "15",
+  "issue": "7",
+  "pages": "e1007007",
+  "ok": true
+ },
+ "Johnson2020": {
+  "doi": "10.1145/3368308.3415397",
+  "authors": [
+   "Johnson JW"
+  ],
+  "year": 2020,
+  "title": "Benefits and Pitfalls of Jupyter Notebooks in the Classroom",
+  "venue": "Proceedings of the 21st Annual Conference on Information Technology Education",
+  "volume": "",
+  "issue": "",
+  "pages": "32-37",
+  "ok": true
+ },
+ "Subotic2022": {
+  "doi": "10.1109/ICSE-SEIP55303.2022.9794067",
+  "authors": [
+   "Subotic P",
+   "Milikic L",
+   "Stojic M"
+  ],
+  "year": 2022,
+  "title": "A Static Analysis Framework for Data Science Notebooks",
+  "venue": "2022 IEEE/ACM 44th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+  "volume": "",
+  "issue": "",
+  "pages": "13-22",
+  "ok": true
+ },
+ "Yang2022": {
+  "doi": "10.1145/3551349.3556918",
+  "authors": [
+   "Yang C",
+   "Brower-Sinning RA",
+   "Lewis G",
+   "KÄStner C"
+  ],
+  "year": 2022,
+  "title": "Data Leakage in Notebooks: Static Detection and Better Processes",
+  "venue": "Proceedings of the 37th IEEE/ACM International Conference on Automated Software Engineering",
+  "volume": "",
+  "issue": "",
+  "pages": "1-12",
+  "ok": true
+ },
+ "McHugh2012": {
+  "doi": "10.11613/BM.2012.031",
+  "authors": [
+   "McHugh ML"
+  ],
+  "year": 2012,
+  "title": "Interrater reliability: the kappa statistic",
+  "venue": "Biochemia Medica",
+  "volume": "",
+  "issue": "",
+  "pages": "276-282",
+  "ok": true
+ },
+ "Robinson2022": {
+  "doi": "10.1145/3524610.3527871",
+  "authors": [
+   "Robinson D",
+   "Enns K",
+   "Koulecar N",
+   "Sihag M"
+  ],
+  "year": 2022,
+  "title": "Two approaches to survival analysis of open source Python projects",
+  "venue": "Proceedings of the 30th IEEE/ACM International Conference on Program Comprehension",
+  "volume": "",
+  "issue": "",
+  "pages": "660-669",
+  "ok": true
+ },
+ "Soltaniani2026": {
+  "doi": "10.1007/s10664-026-10929-w",
+  "authors": [
+   "Soltaniani F",
+   "Ghafari M"
+  ],
+  "year": 2027,
+  "title": "Learning to detect hardcoded secrets",
+  "venue": "Empirical Software Engineering",
+  "volume": "32",
+  "issue": "1",
+  "pages": "23",
+  "ok": true
+ },
+ "Jayasuriya2024": {
+  "doi": "10.1007/s10664-024-10563-4",
+  "authors": [
+   "Jayasuriya D",
+   "Ou S",
+   "Hegde S",
+   "Terragni V",
+   "Dietrich J",
+   "Blincoe K"
+  ],
+  "year": 2025,
+  "title": "An extended study of syntactic breaking changes in the wild",
+  "venue": "Empirical Software Engineering",
+  "volume": "30",
+  "issue": "2",
+  "pages": "42",
+  "ok": true
+ },
+ "Tan2023": {
+  "doi": "10.1007/s10664-023-10397-6",
+  "authors": [
+   "Tan WS",
+   "Wagner M",
+   "Treude C"
+  ],
+  "year": 2024,
+  "title": "Detecting outdated code element references in software repository documentation",
+  "venue": "Empirical Software Engineering",
+  "volume": "29",
+  "issue": "1",
+  "pages": "5",
+  "ok": true
+ },
+ "Venkatesh2024": {
+  "doi": "10.1007/s10664-024-10525-w",
+  "authors": [
+   "Venkatesh APS",
+   "Sabu S",
+   "Chekkapalli M",
+   "Wang J",
+   "Li L",
+   "Bodden E"
+  ],
+  "year": 2024,
+  "title": "Static analysis driven enhancements for comprehension in machine learning notebooks",
+  "venue": "Empirical Software Engineering",
+  "volume": "29",
+  "issue": "5",
+  "pages": "136",
+  "ok": true
+ },
+ "Mohayeji2025": {
+  "doi": "10.1007/s10664-025-10638-w",
+  "authors": [
+   "Mohayeji H",
+   "Agaronian A",
+   "Constantinou E",
+   "Zannone N",
+   "Serebrenik A"
+  ],
+  "year": 2025,
+  "title": "Securing dependencies: A comprehensive study of Dependabot’s impact on vulnerability mitigation",
+  "venue": "Empirical Software Engineering",
+  "volume": "30",
+  "issue": "3",
+  "pages": "89",
+  "ok": true
+ },
+ "Nocera2026": {
+  "doi": "10.1007/s10664-026-10890-8",
+  "authors": [
+   "Nocera S",
+   "Romano S",
+   "Francese R",
+   "Scanniello G"
+  ],
+  "year": 2026,
+  "title": "Security issues in python open-source software: a mining study from GitHub",
+  "venue": "Empirical Software Engineering",
+  "volume": "31",
+  "issue": "6",
+  "pages": "174",
+  "ok": true
+ },
+ "Wilson1927": {
+  "doi": "10.1080/01621459.1927.10502953",
+  "authors": [
+   "Wilson EB"
+  ],
+  "year": 1927,
+  "title": "Probable Inference, the Law of Succession, and Statistical Inference",
+  "venue": "Journal of the American Statistical Association",
+  "volume": "22",
+  "issue": "158",
+  "pages": "209-212",
+  "ok": true
+ },
+ "Kaplan1958": {
+  "doi": "10.1080/01621459.1958.10501452",
+  "authors": [
+   "Kaplan EL",
+   "Meier P"
+  ],
+  "year": 1958,
+  "title": "Nonparametric Estimation from Incomplete Observations",
+  "venue": "Journal of the American Statistical Association",
+  "volume": "53",
+  "issue": "282",
+  "pages": "457-481",
+  "ok": true
+ }
+}
